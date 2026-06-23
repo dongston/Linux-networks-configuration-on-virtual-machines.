@@ -153,6 +153,7 @@ As a result of the work you should provide a report with completed tasks. Each p
 - All screenshots must be cropped so that only the relevant part of the screen is shown;
 - It’s allowed to have several task points shown in one screenshot, but they must all be described in the caption;
 - Install **Ubuntu 24.04 Server LTS** on all virtual machines created during the task.
+- If necessary, save virtual machine dumps for self-checking and demonstration, but do not upload them to the repository.
 
 List of utilities: `ipcalc`, `ip`, `netplan`, `netstat`, `iperf3`, `iptables`, `ping`, `nmap`, `sysctl`, `tcpdump`, `traceroute`, `systemctl`, `telnet`, `dhclient`, `isc-dhcp-server`, `apache2`.
 
@@ -259,10 +260,6 @@ iptables -X
 *Check: nmap output should say: `Host is up`*.
 - Add screenshots with the call and output of the **ping** and **nmap** commands to the report.
 
-##### Save dumps of the virtual machine images
-**P.S. Do not upload dumps to git under any circumstances!**
-
-
 ## Part 5. Static network routing
 
 "So far we have only connected two machines, but now it's time for static routing of the whole network."
@@ -348,9 +345,6 @@ Here is an example of the **traceroute** utility output after adding a gateway:
 `ping -c 1 10.30.0.111` command.
 - Add a screenshot with the call and the output of the used commands to the report.
 
-##### Save dumps of the virtual machine images
-**P.S. Do not upload dumps to git under any circumstances!**
-
 ## Part 6. Dynamic IP configuration using **DHCP**
 
 "Our next step is to learn more about **DHCP** service, which you already know."
@@ -385,9 +379,6 @@ subnet 10.20.0.0 netmask 255.255.255.192
 ##### Request IP address update from ws21
 - Add screenshots of IP before and after update to the report;
 - Describe in the report what **DHCP** server options were used in this point.
-
-##### Save dumps of virtual machine images
-**P.S. Do not upload dumps to git under any circumstances!**
 
 ## Part 7. **NAT**
 
@@ -428,9 +419,6 @@ subnet 10.20.0.0 netmask 255.255.255.192
 ##### Check the TCP connection for **DNAT** by connecting from r1 to the Apache server on ws22 with the `telnet` command (address r2 and port 8080)
 - Add screenshots with the call and the output of the used commands to the report.
 
-##### Save dumps of virtual machine images
-**P.S. Do not upload dumps to git under any circumstances!**
-
 ## Part 8. Bonus. Introduction to **SSH Tunnels**
 
 "Well, that'll be all for now. Do you have any other questions?"
@@ -453,9 +441,6 @@ subnet 10.20.0.0 netmask 255.255.255.192
 ##### Use *Remote TCP forwarding* from ws11 to ws22 to access the web server on ws22 from ws11
 ##### To check if the connection worked in both of the previous steps, go to a second terminal (e.g. with the Alt + F2) and run the `telnet 127.0.0.1 [local port]` command.
 - In the report, describe the commands that you need for doing these 4 steps and add screenshots of their call and output.
-
-##### Save dumps of virtual machine images
-**P.S. Do not upload dumps to git under any circumstances!**
 
 ## Chapter IV
 

@@ -149,6 +149,7 @@ Ishingiz natijasida siz bajarilgan vazifalar haqida hisobot topshirishingiz kera
 - Barcha skrinshotlar ekranning faqat kerakli qismi ko'rinadigan tarzda kesilgan.
 - Bitta skrinshotda bir vaqtning o'zida bir nechta vazifa nuqtalarini ko'rsatishga ruxsat beriladi, ammo ularning barchasi skrinshotning sarlavhasida tasvirlangan bo'lishi kerak.
 - Vazifa davomida yaratilgan barcha virtual mashinalarda o'rnating **Ubuntu 24.04 Server LTS**.
+- Zarur bo‘lganda, virtual mashinalarning damplarini o‘z-o‘zini tekshirish va namoyish qilish uchun saqlang, lekin ularni repozitoriyaga yuklamang.
 
 Utilitalar ro’yxati: `ipcalc`, `ip`, `netplan`, `netstat`, `iperf3`, `iptables`, `ping`, `nmap`, `sysctl`, `tcpdump`, `traceroute`, `systemctl`, `telnet`, `dhclient`, `isc-dhcp-server`, `apache2`.
 
@@ -255,9 +256,6 @@ iptables -X
 *Tekshiring: nmap chiqishi shunday deyishi kerak: `Host is up`*.
 - Hisobotda foydalanilgan **ping** va **nmap** buyruqlarining chaqiruvi va chiqishi bilan skrinshotlarni qo'shing.
 
-##### Virtual mashina tasvirlari qoldiqlarini saqlang
-**P.S. Hech qanday holatda Git-ga damplarni saqlamang!**
-
 ## Part 5. Tarmoqning static marshrutizatsiyasi
 
 `-` Hozirgacha biz faqat ikkita mashinani uladik, ammo endi butun tarmoqni statik marshrutlash vaqti keldi.
@@ -344,9 +342,6 @@ Shlyuz qo'shgandan so'ng **traceroute** utilitasining chiqishi misoli:
 `ping -c 1 10.30.0.111`
 - Hisobotda foydalanilgan buyruqlarning chaqiruvi va chiqishi bilan skrinshotni joylashtiring.
 
-##### Virtual mashinalarning rasmlarini saqlang.
-**P.S. Hech qanday holatda Git-ga axlatlarni saqlamang!**
-
 ## Part 6. DHCP yordamida IP ni dinamik sozlash
 
 `-` Bizning keyingi qadamimiz siz allaqachon bilgan **DHCP** xizmati bilan ko'proq tanishish bo'ladi.
@@ -380,9 +375,6 @@ subnet 10.20.0.0 netmask 255.255.255.192
 ##### ws21 dan IP manzil yangilanishini so'rang.
 - Hisobotda yangilanishdan oldin va keyin IP skrinshotlarini kiriting.
 - Hisobotda ushbu nuqtada qaysi **DHCP** server parametrlaridan foydalanganingizni tasvirlab bering.
-
-##### Virtual mashinalarning dampalarini saqlang.
-**P.S. Hech qanday holatda Git-ga axlatlarni saqlamang!**
 
 ## Part 7. NAT
 `-` Va nihoyat, pirojnoe ustidagi krem sifatida men sizga manzilni o'zgartirish mexanizmi haqida gapirib beraman.
@@ -420,9 +412,6 @@ subnet 10.20.0.0 netmask 255.255.255.192
 ##### **DNAT** uchun TCP ulanishini tekshiring: buning uchun r1 dan ws22 dagi Apache serveriga telnet buyrug'i yordamida ulaning (r2 manzili va 8080 portidan foydalaning).
 - Hisobotda foydalanilgan buyruqlarning chaqiruvi va chiqishi bilan skrinshotlarni joylashtiring.
 
-##### Virtual mashinalarning damplarini saqlang.
-**P.S. Hech qanday holatda Git-ga axlatlarni saqlamang!**
-
 ## Part 8. Qo'shimcha ravishda. **SSH Tunnels** bilan tanishish
 
 `-` Menda hammasi shu. Senda yana biron savol bormi?
@@ -446,9 +435,6 @@ subnet 10.20.0.0 netmask 255.255.255.192
 ##### Ulanish avvalgi ikkala bosqichda ham ishlaganligini tekshirish uchun ikkinchi terminalga o'ting (masalan, Alt + F2 tugmalari yordamida) va buyruqni bajaring:
 `telnet 127.0.0.1 [локальный порт]`
 - Hisobotda ushbu to'rtta bandni bajarish uchun zarur bo'lgan buyruqlarni tavsiflang, shuningdek, ularning chaqiruvi va chiqishining skrinshotlarini ilova qiling.
-
-##### Virtual mashinalarning damplarini saqlang.
-**P.S. Hech qachon git-ga damplarni saqlamang!**
 
 ## Chapter IV
 
